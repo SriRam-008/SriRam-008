@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Sri Ram R
 
-🚀 **Python Full-Stack Developer | Backend-Focused | API Builder**
+🚀 **Python Full-Stack Developer | Backend-Focused | Django & DRF**<br/>
 
-Final-year Computer Science Engineering student specializing in **Python backend development** with a strong focus on **Django, Django REST Framework (DRF), and RESTful APIs**. Passionate about building scalable, clean, and efficient web applications.
+I’m a Computer Science Engineering student and a passionate software developer with a strong focus on **backend development** and **RESTful API design**. I enjoy building scalable, clean, and efficient web applications using modern technologies.
 
 ---
 
@@ -11,41 +11,54 @@ Final-year Computer Science Engineering student specializing in **Python backend
 - 💻 Backend-focused developer
 - 🔧 Interested in APIs, databases & server-side logic
 - 🌱 Learning advanced backend, Docker & cloud basics
-- 🎯 Goal: Grow into a skilled software engineer
+- 🎯 Goal: Become a **Skilled Software Developer** and grow into a senior engineering role
 
 ---
 
 ## 🛠️ Skills
 
 ### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![DRF](https://img.shields.io/badge/DRF-FF1709?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" title="Python" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="48" title="Django" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/encode/django-rest-framework/master/docs/img/logo.png" width="120" title="Django REST Framework (DRF)" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48" title="FastAPI" style="pointer-events:none;" />
+</p>
 
 ### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" title="PostgreSQL" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" title="MySQL" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" title="MongoDB" style="pointer-events:none;" />
+</p>
 
 ### Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" title="HTML5" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" title="CSS3" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="48" title="Bootstrap" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" title="JavaScript" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" title="React" style="pointer-events:none;" />
+</p>
 
 ### Tools & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" title="Docker" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" title="AWS (Amazon Web Services)" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="48" title="Nginx" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" title="Git" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" title="GitHub" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="48" title="GitHub Actions" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="48" title="Postman" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" title="Linux" style="pointer-events:none;" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" title="VS Code" style="pointer-events:none;" />
+</p>
 
 ---
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SriRam-008&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SriRam-008&layout=compact&theme=tokyonight)
+## 📈 GitHub Activity
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SriRam-008&bg_color=000000&color=a3a3a3&line=34a847&point=b3b3b3&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 
-⭐ **Keep learning. Keep building.**
+> ⭐ *Stay consistent • Learn new things • Get better each day*
