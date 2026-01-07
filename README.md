@@ -6,15 +6,6 @@ I’m a Computer Science Engineering student and a passionate software developer
 
 ---
 
-## 🧑‍💻 About Me
-- 🎓 Final-year **CSE student**
-- 💻 Backend-focused developer
-- 🔧 Interested in APIs, databases & server-side logic
-- 🌱 Learning advanced backend, Docker & cloud basics
-- 🎯 Goal: Become a **Skilled Software Developer** and grow into a senior engineering role
-
----
-
 ## 🛠️ Skills
 
 ### Backend
